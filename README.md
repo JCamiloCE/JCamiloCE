@@ -1,6 +1,7 @@
 # Juan Camilo Cortés Esparza
 
 **Senior Unity Developer** · Mobile · PC · Console · VR
+
 Based in Colombia · Open to remote
 
 I have 10+ years of experience shipping games on mobile, PC, console and VR. I turn designers' and artists' ideas into polished, performant experiences, build tools that make teammates faster, and mentor junior developers along the way.
